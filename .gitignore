@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment
+.env
+.venv
+venv/
+
+# Logs
+logs/
+*.log
+
+# Reports output
+reports/output/
+
+# Remember me file
+gui/.remember.json
+
+# Database credentials - IMPORTANT
+# Remove your password from settings.py before uploading!

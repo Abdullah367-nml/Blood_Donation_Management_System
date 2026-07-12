@@ -1,0 +1,10 @@
+# Blood Donation Management System — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+customtkinter==5.2.2
+mysql-connector-python==8.3.0
+bcrypt==4.1.2
+reportlab==4.1.0
+matplotlib==3.8.3
+openpyxl==3.1.2
+Pillow==10.2.0
