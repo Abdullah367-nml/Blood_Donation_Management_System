@@ -170,3 +170,21 @@ Run `main.py` with the green ▶ button or `F5`.
 | `appointments` | Scheduled appointments |
 | `notifications` | System alerts |
 | `activity_logs` | Audit trail |
+
+
+
+## 📸 Screenshots
+
+![Login](screenshots/login.png)
+
+![Dashboard](screenshots/dashboard.png)
+
+![Donors](screenshots/donors.png)
+
+![Inventory](screenshots/inventory.png)
+
+![Requests](screenshots/requests.png)
+
+![Hospitals](screenshots/hospitals.png)
+
+![Appointments](screenshots/appointments.png)
